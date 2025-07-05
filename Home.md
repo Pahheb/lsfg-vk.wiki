@@ -1,0 +1,11 @@
+**Lossless Scaling** is a Windows-exclusive program featuring various algorithms for scaling and interpolating windows.
+
+This project attempts to bring one of its most commonly used features, Lossless Scaling Frame Generation, to Linux users.
+
+If you're looking for more information on how lsfg-vk achieves its goal:
+- [Porting LSFG to native Vulkan](#)
+- [Injecting frames into Vulkan apps](#)
+
+If you're an end user and are having problems:
+- [Frequently Asked Questions](#)
+- [Asking for help properly](#)
