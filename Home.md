@@ -4,7 +4,7 @@ This project attempts to bring one of its most commonly used features, Lossless 
 
 If you're looking for guidance on using the program:
 - [Installation Guide](https://github.com/PancakeTAS/lsfg-vk/wiki/Installation-Guide)
-- [Configuring lsfg-vk](#)
+- [Configuring lsfg-vk](https://github.com/PancakeTAS/lsfg-vk/wiki/Configuring-lsfg%E2%80%90vk)
 
 If you're looking for more information on how lsfg-vk achieves its goal:
 - [Porting LSFG to native Vulkan](#)
