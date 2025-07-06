@@ -4,7 +4,7 @@ Installing & Configuring:
 
 Explaining how lsfg-vk works:
 - [Porting LSFG to native Vulkan](https://github.com/PancakeTAS/lsfg-vk/wiki/Porting-LSFG-to-native-Vulkan)
-- [Injecting frames into Vulkan apps](#)
+- [Injecting frames into Vulkan apps](https://github.com/PancakeTAS/lsfg-vk/wiki/Injecting-frames-into-Vulkan-apps)
 
 Troubleshooting & FAQ:
 - [Frequently Asked Questions](#)
