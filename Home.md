@@ -7,7 +7,7 @@ If you're looking for guidance on using the program:
 - [Configuring lsfg-vk](https://github.com/PancakeTAS/lsfg-vk/wiki/Configuring-lsfg%E2%80%90vk)
 
 If you're looking for more information on how lsfg-vk achieves its goal:
-- [Porting LSFG to native Vulkan](#)
+- [Porting LSFG to native Vulkan](https://github.com/PancakeTAS/lsfg-vk/wiki/Porting-LSFG-to-native-Vulkan)
 - [Injecting frames into Vulkan apps](#)
 
 If you're an end user and are having problems:
