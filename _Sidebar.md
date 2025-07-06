@@ -1,3 +1,5 @@
+[Home](https://github.com/PancakeTAS/lsfg-vk/wiki)
+
 Installing & Configuring:
 - [Installation Guide](https://github.com/PancakeTAS/lsfg-vk/wiki/Installation-Guide)
 - [Configuring lsfg-vk](https://github.com/PancakeTAS/lsfg-vk/wiki/Configuring-lsfg%E2%80%90vk)
