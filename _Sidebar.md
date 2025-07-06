@@ -1,0 +1,11 @@
+Installing & Configuring:
+- [Installation Guide](https://github.com/PancakeTAS/lsfg-vk/wiki/Installation-Guide)
+- [Configuring lsfg-vk](https://github.com/PancakeTAS/lsfg-vk/wiki/Configuring-lsfg%E2%80%90vk)
+
+Explaining how lsfg-vk works:
+- [Porting LSFG to native Vulkan](https://github.com/PancakeTAS/lsfg-vk/wiki/Porting-LSFG-to-native-Vulkan)
+- [Injecting frames into Vulkan apps](#)
+
+Troubleshooting & FAQ:
+- [Frequently Asked Questions](#)
+- [Asking for help properly](https://github.com/PancakeTAS/lsfg-vk/wiki/Asking-for-help-properly)
