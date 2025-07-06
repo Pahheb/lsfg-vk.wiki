@@ -18,6 +18,7 @@ Variable|Recommended Value|Description|Notes
 `LSFG_DLL_PATH`||Override where lsfg-vk looks for Lossless Scaling. Specify the Lossless.dll file here, if you installed LS in a different location.
 `LSFG_LOG_DEBUG`||List of modules to enable debugging for.|This only works on Debug builds.
 `LSFG_LOG_FILE`||Write all messages to a file in addition to the console|
+`LSFG_HDR`|1 when using HDR|Switches the shaders to HDR mode|Do not set this flag if you're not using HDR
 
 Usually, specifying `ENABLE_LSFG=1` and `LSFG_MULTIPLIER` is enough:
 ```
