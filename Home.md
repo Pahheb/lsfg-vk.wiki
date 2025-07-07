@@ -11,5 +11,6 @@ If you're looking for more information on how lsfg-vk achieves its goal:
 - [Injecting frames into Vulkan apps](https://github.com/PancakeTAS/lsfg-vk/wiki/Injecting-frames-into-Vulkan-apps)
 
 If you're an end user and are having problems:
+- [Gamescope Compatibility](https://github.com/PancakeTAS/lsfg-vk/wiki/Gamescope-Compatibility)
 - [Frequently Asked Questions](#)
 - [Asking for help properly](https://github.com/PancakeTAS/lsfg-vk/wiki/Asking-for-help-properly)
