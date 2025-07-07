@@ -2,14 +2,19 @@ List of games tested and how successful they were.
 
 Video Game|Rendering Engine|Environment|System|Status|Version|
 -|-|-|-|-|-
-vkcube | Vulkan | native | AMD R9 5950X,<br>NVIDIA RTX 3080 |Works|a73ce58
-Buckshot Roulette | Vulkan | native | AMD R9 5950X,<br>NVIDIA RTX 3080 |Works|a73ce58
-Quake Remastered | Vulkan | Steam +<br> Proton +<br> Desktop mode | Steam Deck |Works|a73ce58
-Resident Evil 2 Remake | D3D12 | Steam +<br> Proton +<br> Desktop mode | Steam Deck |Works|a73ce58
-Genshin Impact | D3D11 | native +<br> Proton-GE | AMD R9 5950X,<br>NVIDIA RTX 3080 |Works|a73ce58
-Schedule I | D3D11<br>D3D12 | native <br> Proton-GE | AMD R9 5950X,<br>NVIDIA RTX 3080 |Works, but doesn't look smooth|a73ce58
-Quake Remastered | Vulkan  | Steam +<br> Proton +<br> Handheld mode | Steam Deck |Works, but doesn't look smooth|a73ce58
-Resident Evil 2 Remake | D3D12 | Steam +<br> Proton +<br> Handheld mode | Steam Deck |Works, but doesn't look smooth|a73ce58
-vkgears | Vulkan | native | AMD R9 5950X,<br>NVIDIA RTX 3080 |Breaks at 4x|a73ce58
-Celeste | OpenGL | native +<br> Zink | AMD R9 5950X,<br>NVIDIA RTX 3080 |Broken|a73ce58
-glxgears | OpenGL | native +<br> Zink | AMD R9 5950X,<br>NVIDIA RTX 3080 |Broken|a73ce58
+vkcube | Vulkan | native | AMD R9 5950X,<br>NVIDIA RTX 3080 | Works |a73ce58
+Buckshot Roulette | Vulkan | native | AMD R9 5950X,<br>NVIDIA RTX 3080 | Works |a73ce58
+Quake Remastered | Vulkan | Steam +<br> Proton +<br> Desktop mode | Steam Deck | Works |a73ce58
+Resident Evil 2 Remake | D3D12 | Steam +<br> Proton +<br> Desktop mode | Steam Deck | Works |a73ce58
+Genshin Impact | D3D11 | native +<br> Proton-GE | AMD R9 5950X,<br>NVIDIA RTX 3080 | Works |a73ce58
+DOOM: The Dark Ages | Vulkan | Steam +<br> Proton (CachyOS) | Ryzen 5 3600,<br>AMD Radeon RX 590 | Works | a73ce58
+Indiana Jones and the Great Circle | Vulkan | Steam +<br> Proton (CachyOS) | Ryzen 5 3600,<br>AMD Radeon RX 590 | Works | a73ce58
+Quake II RTX | Vulkan | Steam +<br> Proton (CachyOS) | Ryzen 5 3600,<br>AMD Radeon RX 590 | Works | a73ce58
+Metro Exodus | ??? | Steam +<br> Proton (CachyOS) | Ryzen 5 3600,<br>AMD Radeon RX 590 | Works | a73ce58
+Minecraft (Vulkan Mod) | Vulkan | native | AMD R5 2400G | Works | a73ce58
+Schedule I | D3D11<br>D3D12 | native <br> Proton-GE | AMD R9 5950X,<br>NVIDIA RTX 3080 | Works, but doesn't look smooth |a73ce58
+Quake Remastered | Vulkan  | Steam +<br> Proton +<br> Handheld mode | Steam Deck | Works, but doesn't look smooth |a73ce58
+Resident Evil 2 Remake | D3D12 | Steam +<br> Proton +<br> Handheld mode | Steam Deck | Works, but doesn't look smooth |a73ce58
+vkgears | Vulkan | native | AMD R9 5950X,<br>NVIDIA RTX 3080 | Breaks at 4x |a73ce58
+Celeste | OpenGL | native +<br> Zink | AMD R9 5950X,<br>NVIDIA RTX 3080 | Broken |a73ce58
+glxgears | OpenGL | native +<br> Zink | AMD R9 5950X,<br>NVIDIA RTX 3080 | Broken |a73ce58
