@@ -9,5 +9,6 @@ Explaining how lsfg-vk works:
 - [Injecting frames into Vulkan apps](https://github.com/PancakeTAS/lsfg-vk/wiki/Injecting-frames-into-Vulkan-apps)
 
 Troubleshooting & FAQ:
+- [Gamescope Compatibility](https://github.com/PancakeTAS/lsfg-vk/wiki/Gamescope-Compatibility)
 - [Frequently Asked Questions](#)
 - [Asking for help properly](https://github.com/PancakeTAS/lsfg-vk/wiki/Asking-for-help-properly)
