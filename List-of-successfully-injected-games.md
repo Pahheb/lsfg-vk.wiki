@@ -12,6 +12,7 @@ Indiana Jones and the Great Circle | Vulkan | Steam +<br> Proton (CachyOS) | Ryz
 Quake II RTX | Vulkan | Steam +<br> Proton (CachyOS) | Ryzen 5 3600,<br>AMD Radeon RX 590 | Works | a73ce58
 Metro Exodus | ??? | Steam +<br> Proton (CachyOS) | Ryzen 5 3600,<br>AMD Radeon RX 590 | Works | a73ce58
 Minecraft (Vulkan Mod) | Vulkan | native | Ryzen 5 2400G | Works | a73ce58
+Dying Light 1 | D3D11 | Steam +<br> Proton-GE | Ryzen 7 5800H (iGPU off),<br>NVIDIA RTX 3070 (Laptop) | Works | a73ce58
 Orcs Must Die! Deathtrap | D3D12? | Steam +<br> Proton-GE | Ryzen 7 3700X,<br>NVIDIA RTX 3060 TI | Works | a73ce58
 Schedule I | D3D11<br>D3D12 | native <br> Proton-GE | Ryzen 9 5950X,<br>NVIDIA RTX 3080 | Works, but doesn't look smooth |a73ce58
 Quake Remastered | Vulkan  | Steam +<br> Proton +<br> Handheld mode | Steam Deck | Works, but doesn't look smooth |a73ce58
