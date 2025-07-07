@@ -1,4 +1,4 @@
-Gamescope is the compositor used on the Steam Deck. Many Linux users use Gamescope outside of Linux as well, as it provides a nice canvas for a game to run in that doesn't need to fight with the compositor to work properly. It also has some neat upscaling features.
+Gamescope is the compositor used on the Steam Deck. Many Linux users use Gamescope outside of Steam as well, as it provides a nice canvas for a game to run in that doesn't need to fight with the compositor to work properly. It also has some neat upscaling features.
 
 For these exact reasons is Gamescope support one of the most anticipated things of this project.
 I do unfortunately have to announce, that after some research, Gamescope support will be impossible.
