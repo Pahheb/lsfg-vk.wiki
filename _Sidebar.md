@@ -10,5 +10,6 @@ Explaining how lsfg-vk works:
 
 Troubleshooting & FAQ:
 - [Gamescope Compatibility](https://github.com/PancakeTAS/lsfg-vk/wiki/Gamescope-Compatibility)
+- [List of successfully injected games](https://github.com/PancakeTAS/lsfg-vk/wiki/List-of-successfully-injected-games)
 - [Frequently Asked Questions](#)
 - [Asking for help properly](https://github.com/PancakeTAS/lsfg-vk/wiki/Asking-for-help-properly)
