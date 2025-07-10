@@ -12,10 +12,12 @@ Before you can compile lsfg-vk, you will need to install the following component
 - **Clang** compiler (compiling with GCC is not currently supported) 
 - Vulkan headers
 - **CMake**, **meson** and **ninja** build systems
+- **SDL2** or **SDL3** or **GLFW** (for DXVK’s WSI backends)
+- **glslang** (provides `glslangValidator`)
 
 On an Arch Linux-based systems, the following command would install everything that is required:
 ```bash
-$ sudo pacman -S base-devel clang llvm vulkan-headers cmake meson ninja git
+$ sudo pacman -S base-devel clang llvm vulkan-headers cmake meson ninja git sdl2 glslang
 ```
 
 If you're building on the Steam Deck, you might encounter some more issues due to the stripped nature of SteamOS. Try reinstalling essential system packages, or build from another Linux machine entirely.
