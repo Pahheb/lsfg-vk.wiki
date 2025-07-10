@@ -19,6 +19,9 @@ VRChat | ??? | Steam +<br> Proton | Ryzen 7 7800X3D,<br> AMD Radeon RX 6600 XT |
 Roblox | ??? | ??? | Ryzen 7 7800X3D,<br> AMD Radeon RX 6600 XT | Works, but doesn't look smooth | ???
 Eden Emulator | Vulkan | native | Intel i7-12700,<br>NVIDIA RTX 3070 | Works | a73ce58
 Remnant II | ??? | Steam +<br>??? | Ryzen 7 5800X3d,<br> AMD Radeon RX 7900 XTX | Works | a73ce58
+Resonite | Vulkan | Steam +<br>??? | Intel i7-12800H,<br> NVIDIA RTX 3070 TI Laptop | Works | ???
+Minecraft | OpenGL (Zink) | native | ??? | Works | ???
+X-Plane 12 | OpenGL (Zink) | native | Ryzen 7 5800X3D,<br> NVIDIA RTX 3070 | Works | ???
 Schedule I | D3D11<br>D3D12 | native <br> Proton-GE | Ryzen 9 5950X,<br>NVIDIA RTX 3080 | Works, but doesn't look smooth |a73ce58
 Quake Remastered | Vulkan  | Steam +<br> Proton +<br> Handheld mode | Steam Deck | Works, but doesn't look smooth |a73ce58
 Resident Evil 2 Remake | D3D12 | Steam +<br> Proton +<br> Handheld mode | Steam Deck | Works, but doesn't look smooth |a73ce58
