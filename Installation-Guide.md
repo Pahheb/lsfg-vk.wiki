@@ -24,7 +24,7 @@ If you're building on the Steam Deck, you might encounter some more issues due t
 
 ### Obtaining Lossless Scaling and lsfg-vk
 
-Download Lossless Scaling on Steam and switch to the `legacy_2.13` branch in the settings.\
+Download Lossless Scaling on Steam and **make sure you are on the latest version**.\
 Then, download lsfg-vk using the terminal:
 ```bash
 $ git clone --depth 1 https://github.com/PancakeTAS/lsfg-vk
@@ -39,16 +39,14 @@ Here's a list of variables influencing the build process:
 |-|-|-|-|
 |CMAKE_BUILD_TYPE|Release|When set to "Debug", further logging is enabled and debug symbols are included in the build. This is useful for debugging issues.|**Required**
 |CMAKE_INSTALL_PREFIX|`~/.local`|Changes where the program is installed to. If you want a system-wide build you can change it to `/usr` or `/usr/local`, but this is not recommended.|**Required**
-|CMAKE_INTERPROCEDURAL_OPTIMIZATION|ON|Enables LTO. This drastically reduces the filesize and improves performance by a tad bit. LTO can also lead to issues, so turn it off if you encounter any.|Recommended
-|CMAKE_CXX_CLANG_TIDY|""|Disables clang-tidy. Skips code review/analysis, which you don't need..|Recommended
+|LSFGVK_EXCESS_DEBUG||Enables a bunch of debug flags only really needed for development|Optional
+
 
 The recommended way to build is this:
 ```
 $ cmake -B build -G Ninja \
     -DCMAKE_BUILD_TYPE=Release \
-    -DCMAKE_INSTALL_PREFIX=~/.local \
-    -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=ON \
-    -DCMAKE_CXX_CLANG_TIDY=""
+    -DCMAKE_INSTALL_PREFIX=~/.local
 $ cmake --build build
 ```
 
@@ -91,6 +89,8 @@ If you don't have Lossless Scaling in the default Steam path, specify the Lossle
 ```
 
 If it spins slower, it absolutely works. If it doesn't, move to the troubleshooting page.
+
+After you've successfully verified that it works, read [this](https://github.com/PancakeTAS/lsfg-vk/wiki/Configuring-lsfg%E2%80%90vk) wiki page.
 
 ## Cleaning up previous versions
 
