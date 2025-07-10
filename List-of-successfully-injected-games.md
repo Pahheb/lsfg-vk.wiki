@@ -14,6 +14,11 @@ Metro Exodus | ??? | Steam +<br> Proton (CachyOS) | Ryzen 5 3600,<br>AMD Radeon 
 Minecraft (Vulkan Mod) | Vulkan | native | Ryzen 5 2400G | Works | a73ce58
 Dying Light 1 | D3D11 | Steam +<br> Proton-GE | Ryzen 7 5800H (iGPU off),<br>NVIDIA RTX 3070 (Laptop) | Works | a73ce58
 Orcs Must Die! Deathtrap | D3D12? | Steam +<br> Proton-GE | Ryzen 7 3700X,<br>NVIDIA RTX 3060 TI | Works | a73ce58
+Ratchet & Clank: Rift Apart | ??? | Lutris +<br> Proton-GE | Intel i7-12700,<br>NVIDIA RTX 4070 | Works | a73ce58
+VRChat | ??? | Steam +<br> Proton | Ryzen 7 7800X3D,<br> AMD Radeon RX 6600 XT | Works (Non-VR) | ???
+Roblox | ??? | ??? | Ryzen 7 7800X3D,<br> AMD Radeon RX 6600 XT | Works, but doesn't look smooth | ???
+Eden Emulator | Vulkan | native | Intel i7-12700,<br>NVIDIA RTX 3070 | Works | a73ce58
+Remnant II | ??? | Steam +<br>??? | Ryzen 7 5800X3d,<br> AMD Radeon RX 7900 XTX | Works | a73ce58
 Schedule I | D3D11<br>D3D12 | native <br> Proton-GE | Ryzen 9 5950X,<br>NVIDIA RTX 3080 | Works, but doesn't look smooth |a73ce58
 Quake Remastered | Vulkan  | Steam +<br> Proton +<br> Handheld mode | Steam Deck | Works, but doesn't look smooth |a73ce58
 Resident Evil 2 Remake | D3D12 | Steam +<br> Proton +<br> Handheld mode | Steam Deck | Works, but doesn't look smooth |a73ce58
