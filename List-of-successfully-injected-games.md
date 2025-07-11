@@ -8,7 +8,7 @@ Video Game|Launcher|Proton version|Compatible?|Note
 -|-|-|-|-
 vkcube _(Vulkan)_|||Yes|
 Buckshot Roulette _(Vulkan)_|||Yes|
-Genshin Impact _(D3D11)_||Proton-GE|Partal|Poor frame pacing
+Genshin Impact _(D3D11)_||Proton-GE|Yes|
 Celeste _(OpenGL via Zink)_|||No|
 glxgears _(OpenGL via Zink)_|||No|
 vkgears _(Vulkan)_|||Yes|
