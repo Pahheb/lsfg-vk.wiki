@@ -1,7 +1,4 @@
-If you're encountering any issue with lsfg-vk, follow this guide to report your findings properly.
-
-## Reporting issues properly
-
+If you're encountering any issue with lsfg-vk, follow this guide to report your findings properly.\
 It doesn't help if you say "it doesn't work" or "this is broken". You need to provide as much information as possible.
 
 First, you will need to get a debug build. Read through the [installation guide](https://github.com/PancakeTAS/lsfg-vk/wiki/Installation-Guide) if you somehow haven't yet. Your build command should look something like this:
@@ -46,8 +43,6 @@ $ truncate -s 0 ~/.steam/steam/logs/console-linux.txt
 ```
 
 Send both `output.log` or the `console-linux.txt` alongside your other findings.
-
-### Reporting the problem
 
 Include all the information about your environment:
 1. What Linux distro are you on?
