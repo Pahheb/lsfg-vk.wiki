@@ -12,7 +12,7 @@ Genshin Impact _(D3D11)_||Proton-GE|Partal|Poor frame pacing
 Celeste _(OpenGL via Zink)_|||No|
 glxgears _(OpenGL via Zink)_|||No|
 vkgears _(Vulkan)_|||Yes|
-Schedule I _(D3D11/D3D12)_||Proton-GE|Partial|Doesn't look smooth
+Schedule I _(D3D11/D3D12)_||Proton-GE|Yes|
 Dying Light 1 _(D3D11)_|Steam|Proton-GE|Yes|
 Eden Emulator _(Vulkan)_|||Yes|
 Orcs Must Die! Deathtrap _(D3D12)_|Steam|Proton-GE|Yes|
