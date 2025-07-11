@@ -21,8 +21,13 @@ Resonite _(Unknown)_|Steam|Unknown|Yes|
 Helldivers 2 _(D3D12)_|Steam|Proton-GE|Yes
 Minecraft _(OpenGL via Zink)_|||Partial|Occasional flicker
 PCSX2 _(Vulkan)_|||Works
-BeamNG.drive _(Vulkan)_|Steam|Unspecified|Partial|Poor frame pacing
-Crash Bandicoot N.Sane Trilogy _(Unknown)_|Steam|Unspecified|Works|
+BeamNG.drive _(Vulkan)_|Steam|Unknown|Partial|Poor frame pacing
+Crash Bandicoot N.Sane Trilogy _(Unknown)_|Steam|Unknown|Works|
+Mortal Kombat XL _(Unknown)_|Steam|Unknown|Works|
+Final Fantasy 14 _(Unknown)_|xivlauncher-rb|Unknown|Works|
+Elden Ring Nightreign _(D3D12)_|Unknown|Unknown|Works|
+Bloodborne -Shadps4 _(D3D12)_|Unknown|Partial|Doesn't look smooth
+Dark Souls: Prepare to Die Edition _(D3D9)_|Unknown|Works|Applied on gamescope
 
 ### AMD GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
@@ -35,9 +40,13 @@ VRChat _(Unknown)_|Steam|Steam Proton|Works (Non-VR)|
 Remnant II _(Unknown)_|Steam|Unknown|Yes|
 Red Dead Redemption 2 _(Vulkan)_|Steam|Steam Proton|Works|
 Hunt Showdown 1896 _(D3D11)_|Steam|Steam Proton|Works|
-XCOM 2 _(D3D11)_|Steam|Unspecified|Works
-Tales of Symphonia _(D3D9)_|Steam|Unspecified|Broken|32-bit game
+XCOM 2 _(D3D11)_|Steam|Unknown|Works
+Tales of Symphonia _(D3D9)_|Steam|Unknown|Broken|32-bit game
 Bodycam _(D3D11)_|Steam|Proton (CachyOS)|Works|
+THE FINALS _(Unknown)_|Steam||Works|
+Dune Awakening _(D3D12)_|Steam|Unknown|Works|
+Path of Exile _(Vulkan)_|Steam|Unknown|Works|
+Doom Dark Ages _(Vulkan)_|Steam|Proton (CachyOS)|Works|
 
 ### Intel GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
