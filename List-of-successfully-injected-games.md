@@ -3,6 +3,7 @@ The results are taken from the #linux-reports channel in the Discord channel.
 
 Note: Steam Deck Game Mode results are ignored, because they are fully broken at the moment.
 
+### NVIDIA GPU primary
 Video Game|Launcher|Proton version|Compatible?|Note
 -|-|-|-|-
 vkcube _(Vulkan)_|||Yes|
@@ -28,6 +29,9 @@ Final Fantasy 14 _(Unknown)_|xivlauncher-rb|Unknown|Works|
 Elden Ring Nightreign _(D3D12)_|Unknown|Unknown|Works|
 Bloodborne -Shadps4 _(D3D12)_|Unknown|Unknown|Partial|Doesn't look smooth
 Dark Souls: Prepare to Die Edition _(D3D9)_|Unknown|Unknown|Works|Applied on gamescope
+CEMU _(Vulkan)_|||Works|
+Minecraft Education Edition _(D3D12)_|Lutris|Proton-GE|Works|
+Overwatch 2 _(Unknown)_|Lutris|Wine-TKG-Staging|Works|
 
 ### AMD GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
@@ -41,12 +45,19 @@ Remnant II _(Unknown)_|Steam|Unknown|Yes|
 Red Dead Redemption 2 _(Vulkan)_|Steam|Steam Proton|Works|
 Hunt Showdown 1896 _(D3D11)_|Steam|Steam Proton|Works|
 XCOM 2 _(D3D11)_|Steam|Unknown|Works
-Tales of Symphonia _(D3D9)_|Steam|Unknown|Broken|32-bit game
+Tales of Symphonia _(D3D9)_|Steam|Unknown|Works|32-bit game, set `PROTON_ENABLE_WOW64=1`
 Bodycam _(D3D11)_|Steam|Proton (CachyOS)|Works|
 THE FINALS _(Unknown)_|Steam||Works|
 Dune Awakening _(D3D12)_|Steam|Unknown|Works|
 Path of Exile _(Vulkan)_|Steam|Unknown|Works|
 Doom Dark Ages _(Vulkan)_|Steam|Proton (CachyOS)|Works|
+F1 22 _(Unknown)_|Steam|Unknown|Partial|Poor frame pacing
+Genshin Impact _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Works|
+Honkai Star Rail _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Works|
+Zenless Zone Zero _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Works|
+Elden Ring Nightreign _(D3D12)_|Steam (Native)|Unknown|Works|
+Eden _(Vulkan)_|||Works|
+Forza Horizon 5 _(D3D12)_|Steam|Proton (CachyOS)|Works|
 
 ### Intel GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
