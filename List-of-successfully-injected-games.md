@@ -1,4 +1,3 @@
-# List of games tested and how successful they were.
 The results are taken from the #linux-reports channel in the Discord channel.
 
 Note: Steam Deck Game Mode results are ignored, because they are fully broken at the moment.
