@@ -1,4 +1,4 @@
-List of games tested and how successful they were.
+# List of games tested and how successful they were.
 The results are taken from the #linux-reports channel in the Discord channel.
 
 Note: Steam Deck Game Mode results are ignored, because they are fully broken at the moment.
@@ -59,7 +59,7 @@ THE FINALS _(Unknown)_|Steam||Yes|
 Dune Awakening _(D3D12)_|Steam|Unknown|Yes|
 Path of Exile _(Vulkan)_|Steam|Unknown|Yes|
 Doom Dark Ages _(Vulkan)_|Steam|Proton (CachyOS)|Yes|
-F1 22 _(Unknown)_|Steam|Unknown|Partial|Poor frame pacing
+F1 22 _(Unknown)_|Steam|Unknown|Yes|
 Genshin Impact _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Yes|
 Honkai Star Rail _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Yes|
 Zenless Zone Zero _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Yes|
