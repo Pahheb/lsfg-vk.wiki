@@ -13,34 +13,44 @@ Orcs Must Die! Deathtrap _(D3D12)_|Steam|Proton-GE|Yes|
 Ratchet & Clank: Rift Apart _(Unknown)_|Lutris|Proton-GE|Yes|
 X-Plane 12 _(Vulkan)_|||Yes|
 Resonite _(Unknown)_|Steam|Unknown|Yes|
+Helldivers 2 _(D3D12)_|Steam|Proton-GE|Yes
+Minecraft _(OpenGL via Zink)_|||Partial|Occasional flicker
+PCSX2 _(Vulkan)_|||Works
+BeamNG.drive _(Vulkan)_|Steam|Unspecified|Partial|Poor frame pacing
+Crash Bandicoot N.Sane Trilogy _(Unknown)_|Steam|Unspecified|Works|
 
 ### AMD GPU primary
-Video Game|Through Steam?|Proton version|Compatible|Note
+Video Game|Launcher|Proton version|Compatible|Note
 -|-|-|-|-
-DOOM: The Dark Ages _(Vulkan)_|Yes|Proton (CachyOS)|Yes|
-Indiana Jones and the Great Circle _(Vulkan)_|Yes|Proton (CachyOS)|Yes|
-Quake II RTX _(Vulkan)_|Yes|Proton (CachyOS)|Yes|
-Metro Exodus _(Unknown)_|Yes|Proton (CachyOS)|Yes|
-VRChat _(Unknown)_|Yes|Steam Proton|Works (Non-VR)|
-Remnant II _(Unknown)_|Yes|Unknown|Yes|
+DOOM: The Dark Ages _(Vulkan)_|Steam|Proton (CachyOS)|Yes|
+Indiana Jones and the Great Circle _(Vulkan)_|Steam|Proton (CachyOS)|Yes|
+Quake II RTX _(Vulkan)_|Steam|Proton (CachyOS)|Yes|
+Metro Exodus _(Unknown)_|Steam|Proton (CachyOS)|Yes|
+VRChat _(Unknown)_|Steam|Steam Proton|Works (Non-VR)|
+Remnant II _(Unknown)_|Steam|Unknown|Yes|
+Red Dead Redemption 2 _(Vulkan)_|Steam|Steam Proton|Works|
+Hunt Showdown 1896 _(D3D11)_|Steam|Steam Proton|Works|
+XCOM 2 _(D3D11)_|Steam|Unspecified|Works
+Tales of Symphonia _(D3D9)_|Steam|Unspecified|Broken|32-bit game
+Bodycam _(D3D11)_|Steam|Proton (CachyOS)|Works|
 
 ### Intel GPU primary
-Video Game|Through Steam?|Proton version|Compatible|Note
+Video Game|Launcher|Proton version|Compatible|Note
 -|-|-|-|-
 *(No tests)*
 
 ### AMD iGPU primary
-Video Game|Through Steam?|Proton version|Compatible|Note
+Video Game|Launcher|Proton version|Compatible|Note
 -|-|-|-|-
 Minecraft _(Vulkan Mod)_|No||Yes|
 
 ### Intel iGPU primary
-Video Game|Through Steam?|Proton version|Compatible|Note
+Video Game|Launcher|Proton version|Compatible|Note
 -|-|-|-|-
 *(No tests)*
 
 ### Steam Deck
-Video Game|Through Steam?|Proton version|Compatible|Note
+Video Game|Launcher|Proton version|Compatible|Note
 -|-|-|-|-
-Quake Remastered _(Vulkan)_|Yes|Proton|Yes|Desktop mode
-Resident Evil 2 Remake _(D3D12)_|Yes|Proton|Yes|Desktop mode
+Quake Remastered _(Vulkan)_|Steam|Proton|Yes|Desktop mode
+Resident Evil 2 Remake _(D3D12)_|Steam|Proton|Yes|Desktop mode
