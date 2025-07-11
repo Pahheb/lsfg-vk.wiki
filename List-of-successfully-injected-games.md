@@ -37,6 +37,9 @@ Skyrim Special Edition _(Unknown)_|Unknown|Unknown|Yes|
 Helldivers 2 _(D3D12)_|Steam|Steam Proton|Yes|
 Dirt Rally 2.0 _(D3D11)_|Steam|Steam Proton|Yes|
 Roblox _(Vulkan)_|||Partial|Disconnects after few minutes
+Subnautica _(D3D11)_|Steam|Steam Proton|Yes|
+Doom Eternal _(Vulkan)_|Steam|Unknown|Yes|
+Stray _(D3D11, D3D12)_|Steam|Steam Proton|Yes|
 
 ### AMD GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
@@ -50,7 +53,7 @@ Remnant II _(Unknown)_|Steam|Unknown|Yes|
 Red Dead Redemption 2 _(Vulkan)_|Steam|Steam Proton|Yes|
 Hunt Showdown 1896 _(D3D11)_|Steam|Steam Proton|Yes|
 XCOM 2 _(D3D11)_|Steam|Unknown|Yes|
-Tales of Symphonia _(D3D9)_|Steam|Unknown|Yes|32-bit game, set `PROTON_ENABLE_WOW64=1`
+Tales of Symphonia _(D3D9)_|Steam|Unknown|Yes|32-bit game, set `PROTON_USE_WOW64=1`
 Bodycam _(D3D11)_|Steam|Proton (CachyOS)|Yes|
 THE FINALS _(Unknown)_|Steam||Yes|
 Dune Awakening _(D3D12)_|Steam|Unknown|Yes|
@@ -63,6 +66,13 @@ Zenless Zone Zero _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Yes|
 Elden Ring Nightreign _(D3D12)_|Steam (Native)|Unknown|Yes|
 Eden _(Vulkan)_|||Yes|
 Forza Horizon 5 _(D3D12)_|Steam|Proton (CachyOS)|Yes|
+Helldivers 2 _(D3D12)_|Steam|Proton (CachyOS)|Yes|
+VKDoom _(Vulkan)_|||Yes|
+Dhewm3 _(OpenGL via Zink)_|||Yes|
+Shadow of the Tomb Raider _(Vulkan)_|Steam|Unknown|Yes|
+Quake 4 _(OpenGL via Zink)_|Steam|Proton Bleeding Edge|Yes|32-bit game, set `PROTON_USE_WOW64=1`
+Return to Castle Wolfenstein _(OpenGL via Zink)_|Steam|Proton Bleeding Edge|Yes|
+Wuthering Waves _(D3D12)_|Steam|Proton (CachyOS)|Yes|
 
 ### Intel GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
