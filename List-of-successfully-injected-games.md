@@ -1,7 +1,5 @@
 The results are taken from the #linux-reports channel in the Discord channel.
 
-Note: Steam Deck Game Mode results are ignored, because they are fully broken at the moment.
-
 ### NVIDIA GPU primary
 Video Game|Launcher|Proton version|Compatible?|Note
 -|-|-|-|-
@@ -39,6 +37,11 @@ Roblox _(Vulkan)_|||Partial|Disconnects after few minutes
 Subnautica _(D3D11)_|Steam|Steam Proton|Yes|
 Doom Eternal _(Vulkan)_|Steam|Unknown|Yes|
 Stray _(D3D11, D3D12)_|Steam|Steam Proton|Yes|
+Rock of Ages 2 _(D3D11)_|Steam|Steam Proton|Yes|
+Mudrunner _(D3D9)_|Steam|Steam Proton|Yes|
+Metro 2033 Redux _(D3D11)_|Steam|Steam Proton|Yes|
+World of Tanks _(Unknown)_|Steam|Proton-GE|Yes|
+Terraria _(OpenGL via Zink)_|Steam||Yes|
 
 ### AMD GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
@@ -47,7 +50,7 @@ DOOM: The Dark Ages _(Vulkan)_|Steam|Proton (CachyOS)|Yes|
 Indiana Jones and the Great Circle _(Vulkan)_|Steam|Proton (CachyOS)|Yes|
 Quake II RTX _(Vulkan)_|Steam|Proton (CachyOS)|Yes|
 Metro Exodus _(Unknown)_|Steam|Proton (CachyOS)|Yes|
-VRChat _(Unknown)_|Steam|Steam Proton|Works (Non-VR)|
+VRChat _(Unknown)_|Steam|Steam Proton|Yes (Non-VR)|
 Remnant II _(Unknown)_|Steam|Unknown|Yes|
 Red Dead Redemption 2 _(Vulkan)_|Steam|Steam Proton|Yes|
 Hunt Showdown 1896 _(D3D11)_|Steam|Steam Proton|Yes|
@@ -72,6 +75,18 @@ Shadow of the Tomb Raider _(Vulkan)_|Steam|Unknown|Yes|
 Quake 4 _(OpenGL via Zink)_|Steam|Proton Bleeding Edge|Yes|32-bit game, set `PROTON_USE_WOW64=1`
 Return to Castle Wolfenstein _(OpenGL via Zink)_|Steam|Proton Bleeding Edge|Yes|
 Wuthering Waves _(D3D12)_|Steam|Proton (CachyOS)|Yes|
+Marvel's Spider-Man 2 _(D3D12)_|Steam|Stream Proton|Yes|
+Car Drift Online _(Unknown)_|Unknown|Unknown|Yes|
+S.T.A.L.K.E.R. 2 _(D3D12)_|Steam|Proton EM 10|Yes|
+Eve Online _(D3D12)_|Unknown|Unknown|Yes|
+Factorio _(OpenGL via Zink)_|||Yes|
+System Shock Remake _(D3D11)_|Steam|Proton EM 10|Yes|
+Dirt Rally _(Vulkan)_|Unknown|Wine TKG 10.7 Staging|Yes|
+Diablo IV _(D3D12)_|Steam|Steam Proton|Yes|
+Cities Skylines 2 _(D3D11)_|Steam|Proton-GE|Yes|
+Wuthering Waves _(Unknown)_||Wine TKG 10.7 Staging|Yes|
+Prey (2017) _(D3D11)_|Steam|Proton EM 10|Yes|
+No Man's Sky _(Vulkan)_||Wine TKG 10.7 Staging|Yes|
 
 ### Intel GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
@@ -103,4 +118,5 @@ Resident Evil 2 Remake _(D3D12)_|Steam|Steam Proton|Yes|Desktop mode
 A Hat In Time _(Unknown)_|Steam|Proton-GE|Yes|Desktop Mode
 Dark Souls III _(D3D11)_|Steam|Steam Proton|Yes|Desktop Mode
 Death Stranding: Directors Cut _(D3D12)_|Steam|Steam Proton|Yes|Desktop Mode
-
+Cyberpunk 2077 _(D3D12)_|Steam|Steam Proton|Mode unspecified
+Yakuza 5 Remastered _(D3D11)_|Steam||Mode unspecified
