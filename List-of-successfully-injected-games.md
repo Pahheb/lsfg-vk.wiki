@@ -22,7 +22,7 @@ Resonite _(Unknown)_|Steam|Unknown|Yes|
 Helldivers 2 _(D3D12)_|Steam|Proton-GE|Yes
 Minecraft _(OpenGL via Zink)_|||Partial|Occasional flicker
 PCSX2 _(Vulkan)_|||Yes|
-BeamNG.drive _(Vulkan)_|Steam|Unknown|Partial|Poor frame pacing
+BeamNG.drive _(Vulkan)_|Steam|Unknown|Yes|
 Crash Bandicoot N.Sane Trilogy _(Unknown)_|Steam|Unknown|Yes|
 Mortal Kombat XL _(Unknown)_|Steam|Unknown|Yes|
 Final Fantasy 14 _(Unknown)_|xivlauncher-rb|Unknown|Yes|
