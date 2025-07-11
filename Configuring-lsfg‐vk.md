@@ -32,7 +32,7 @@ If you want to see how well lsfg-vk performs on your system, you can use the int
 ```bash
 $ LD_PRELOAD=~/.local/lib/liblsfg-vk.so LSFG_BENCHMARK=1 (...) /bin/echo -n
 ```
-Instead of `(...)` you can specify the flags above as well as `LSFG_EXTENT_WIDTH` and `LSFG_EXTENT_HEIGHT` which change the resolution of the test.
+Instead of `(...)` you can specify the flags above as well as `LSFG_EXTENT_WIDTH` and `LSFG_EXTENT_HEIGHT` which change the resolution of the test. If you're having issues with the device selection, use `LSFG_DEVICE_UUID` to override the device used in the benchmark (The device id is 0x(vendorid)(deviceid) in decimal)
 
 The output of the test should look something like this:
 ```log
