@@ -57,6 +57,12 @@ Video Game|Launcher|Proton version|Compatible|Note
 Video Game|Launcher|Proton version|Compatible|Note
 -|-|-|-|-
 Minecraft _(Vulkan Mod)_|No||Yes|
+Phasmophobia _(D3D11, D3D12)_|Steam|Steam Proton|Works|
+Lethal Company _(Unknown)_|Steam|Steam Proton|Works|
+Outlast Trials _(Unknown)_Steam|Steam Proton|Works|
+Insurgency: Sandstorm _(Unknown)_|Steam|Steam Proton|Works|
+The Long Drive _(Unknown)_|Steam|Steam Proton|Works|
+Content Warning _(Unknown)_|Steam|Steam Proton|Works|
 
 ### Intel iGPU primary
 Video Game|Launcher|Proton version|Compatible|Note
