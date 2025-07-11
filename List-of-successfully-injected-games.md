@@ -32,6 +32,11 @@ Dark Souls: Prepare to Die Edition _(D3D9)_|Unknown|Unknown|Works|Applied on gam
 CEMU _(Vulkan)_|||Works|
 Minecraft Education Edition _(D3D12)_|Lutris|Proton-GE|Works|
 Overwatch 2 _(Unknown)_|Lutris|Wine-TKG-Staging|Works|
+Lies of P _(D3D12)_|Steam|Steam Proton|Works|
+Skyrim Special Edition _(Unknown)_|Unknown|Unknown|Works|
+Helldivers 2 _(D3D12)_|Steam|Steam Proton|Works|
+Dirt Rally 2.0 _(D3D11)_|Steam|Steam Proton|Works|
+Roblox _(Vulkan)_|||Partial|Disconnects after few minutes
 
 ### AMD GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
@@ -67,13 +72,14 @@ Video Game|Launcher|Proton version|Compatible|Note
 ### AMD iGPU primary
 Video Game|Launcher|Proton version|Compatible|Note
 -|-|-|-|-
-Minecraft _(Vulkan Mod)_|No||Yes|
+Minecraft _(Vulkan Mod)_|||Yes|
 Phasmophobia _(D3D11, D3D12)_|Steam|Steam Proton|Works|
 Lethal Company _(Unknown)_|Steam|Steam Proton|Works|
 Outlast Trials _(Unknown)_|Steam|Steam Proton|Works|
 Insurgency: Sandstorm _(Unknown)_|Steam|Steam Proton|Works|
 The Long Drive _(Unknown)_|Steam|Steam Proton|Works|
 Content Warning _(Unknown)_|Steam|Steam Proton|Works|
+Doom The Dark Ages _(Vulkan)_|Steam|Proton (CachyOS)|Works|
 
 ### Intel iGPU primary
 Video Game|Launcher|Proton version|Compatible|Note
@@ -83,5 +89,9 @@ Video Game|Launcher|Proton version|Compatible|Note
 ### Steam Deck
 Video Game|Launcher|Proton version|Compatible|Note
 -|-|-|-|-
-Quake Remastered _(Vulkan)_|Steam|Proton|Yes|Desktop mode
-Resident Evil 2 Remake _(D3D12)_|Steam|Proton|Yes|Desktop mode
+Quake Remastered _(Vulkan)_|Steam|Steam Proton|Yes|Desktop mode
+Resident Evil 2 Remake _(D3D12)_|Steam|Steam Proton|Yes|Desktop mode
+A Hat In Time _(Unknown)_|Steam|Proton-GE|Yes|Desktop Mode
+Dark Souls III _(D3D11)_|Steam|Steam Proton|Desktop Mode
+Death Stranding: Directors Cut _(D3D12)_|Steam|Steam Proton|Desktop Mode
+
