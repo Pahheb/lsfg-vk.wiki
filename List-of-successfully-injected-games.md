@@ -26,8 +26,8 @@ Crash Bandicoot N.Sane Trilogy _(Unknown)_|Steam|Unknown|Works|
 Mortal Kombat XL _(Unknown)_|Steam|Unknown|Works|
 Final Fantasy 14 _(Unknown)_|xivlauncher-rb|Unknown|Works|
 Elden Ring Nightreign _(D3D12)_|Unknown|Unknown|Works|
-Bloodborne -Shadps4 _(D3D12)_|Unknown|Partial|Doesn't look smooth
-Dark Souls: Prepare to Die Edition _(D3D9)_|Unknown|Works|Applied on gamescope
+Bloodborne -Shadps4 _(D3D12)_|Unknown|Unknown|Partial|Doesn't look smooth
+Dark Souls: Prepare to Die Edition _(D3D9)_|Unknown|Unknown|Works|Applied on gamescope
 
 ### AMD GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
