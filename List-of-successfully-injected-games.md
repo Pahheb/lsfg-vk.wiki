@@ -21,21 +21,21 @@ X-Plane 12 _(Vulkan)_|||Yes|
 Resonite _(Unknown)_|Steam|Unknown|Yes|
 Helldivers 2 _(D3D12)_|Steam|Proton-GE|Yes
 Minecraft _(OpenGL via Zink)_|||Partial|Occasional flicker
-PCSX2 _(Vulkan)_|||Works
+PCSX2 _(Vulkan)_|||Yes|
 BeamNG.drive _(Vulkan)_|Steam|Unknown|Partial|Poor frame pacing
-Crash Bandicoot N.Sane Trilogy _(Unknown)_|Steam|Unknown|Works|
-Mortal Kombat XL _(Unknown)_|Steam|Unknown|Works|
-Final Fantasy 14 _(Unknown)_|xivlauncher-rb|Unknown|Works|
-Elden Ring Nightreign _(D3D12)_|Unknown|Unknown|Works|
+Crash Bandicoot N.Sane Trilogy _(Unknown)_|Steam|Unknown|Yes|
+Mortal Kombat XL _(Unknown)_|Steam|Unknown|Yes|
+Final Fantasy 14 _(Unknown)_|xivlauncher-rb|Unknown|Yes|
+Elden Ring Nightreign _(D3D12)_|Unknown|Unknown|Yes|
 Bloodborne -Shadps4 _(D3D12)_|Unknown|Unknown|Partial|Doesn't look smooth
-Dark Souls: Prepare to Die Edition _(D3D9)_|Unknown|Unknown|Works|Applied on gamescope
-CEMU _(Vulkan)_|||Works|
-Minecraft Education Edition _(D3D12)_|Lutris|Proton-GE|Works|
-Overwatch 2 _(Unknown)_|Lutris|Wine-TKG-Staging|Works|
-Lies of P _(D3D12)_|Steam|Steam Proton|Works|
-Skyrim Special Edition _(Unknown)_|Unknown|Unknown|Works|
-Helldivers 2 _(D3D12)_|Steam|Steam Proton|Works|
-Dirt Rally 2.0 _(D3D11)_|Steam|Steam Proton|Works|
+Dark Souls: Prepare to Die Edition _(D3D9)_|Unknown|Unknown|Yes|Applied on gamescope
+CEMU _(Vulkan)_|||Yes|
+Minecraft Education Edition _(D3D12)_|Lutris|Proton-GE|Yes|
+Overwatch 2 _(Unknown)_|Lutris|Wine-TKG-Staging|Yes|
+Lies of P _(D3D12)_|Steam|Steam Proton|Yes|
+Skyrim Special Edition _(Unknown)_|Unknown|Unknown|Yes|
+Helldivers 2 _(D3D12)_|Steam|Steam Proton|Yes|
+Dirt Rally 2.0 _(D3D11)_|Steam|Steam Proton|Yes|
 Roblox _(Vulkan)_|||Partial|Disconnects after few minutes
 
 ### AMD GPU primary
@@ -47,22 +47,22 @@ Quake II RTX _(Vulkan)_|Steam|Proton (CachyOS)|Yes|
 Metro Exodus _(Unknown)_|Steam|Proton (CachyOS)|Yes|
 VRChat _(Unknown)_|Steam|Steam Proton|Works (Non-VR)|
 Remnant II _(Unknown)_|Steam|Unknown|Yes|
-Red Dead Redemption 2 _(Vulkan)_|Steam|Steam Proton|Works|
-Hunt Showdown 1896 _(D3D11)_|Steam|Steam Proton|Works|
-XCOM 2 _(D3D11)_|Steam|Unknown|Works
-Tales of Symphonia _(D3D9)_|Steam|Unknown|Works|32-bit game, set `PROTON_ENABLE_WOW64=1`
-Bodycam _(D3D11)_|Steam|Proton (CachyOS)|Works|
-THE FINALS _(Unknown)_|Steam||Works|
-Dune Awakening _(D3D12)_|Steam|Unknown|Works|
-Path of Exile _(Vulkan)_|Steam|Unknown|Works|
-Doom Dark Ages _(Vulkan)_|Steam|Proton (CachyOS)|Works|
+Red Dead Redemption 2 _(Vulkan)_|Steam|Steam Proton|Yes|
+Hunt Showdown 1896 _(D3D11)_|Steam|Steam Proton|Yes|
+XCOM 2 _(D3D11)_|Steam|Unknown|Yes|
+Tales of Symphonia _(D3D9)_|Steam|Unknown|Yes|32-bit game, set `PROTON_ENABLE_WOW64=1`
+Bodycam _(D3D11)_|Steam|Proton (CachyOS)|Yes|
+THE FINALS _(Unknown)_|Steam||Yes|
+Dune Awakening _(D3D12)_|Steam|Unknown|Yes|
+Path of Exile _(Vulkan)_|Steam|Unknown|Yes|
+Doom Dark Ages _(Vulkan)_|Steam|Proton (CachyOS)|Yes|
 F1 22 _(Unknown)_|Steam|Unknown|Partial|Poor frame pacing
-Genshin Impact _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Works|
-Honkai Star Rail _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Works|
-Zenless Zone Zero _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Works|
-Elden Ring Nightreign _(D3D12)_|Steam (Native)|Unknown|Works|
-Eden _(Vulkan)_|||Works|
-Forza Horizon 5 _(D3D12)_|Steam|Proton (CachyOS)|Works|
+Genshin Impact _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Yes|
+Honkai Star Rail _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Yes|
+Zenless Zone Zero _(D3D11)_|umu-launcher|Proton-GE (NTSYNC)|Yes|
+Elden Ring Nightreign _(D3D12)_|Steam (Native)|Unknown|Yes|
+Eden _(Vulkan)_|||Yes|
+Forza Horizon 5 _(D3D12)_|Steam|Proton (CachyOS)|Yes|
 
 ### Intel GPU primary
 Video Game|Launcher|Proton version|Compatible|Note
@@ -73,13 +73,13 @@ Video Game|Launcher|Proton version|Compatible|Note
 Video Game|Launcher|Proton version|Compatible|Note
 -|-|-|-|-
 Minecraft _(Vulkan Mod)_|||Yes|
-Phasmophobia _(D3D11, D3D12)_|Steam|Steam Proton|Works|
-Lethal Company _(Unknown)_|Steam|Steam Proton|Works|
-Outlast Trials _(Unknown)_|Steam|Steam Proton|Works|
-Insurgency: Sandstorm _(Unknown)_|Steam|Steam Proton|Works|
-The Long Drive _(Unknown)_|Steam|Steam Proton|Works|
-Content Warning _(Unknown)_|Steam|Steam Proton|Works|
-Doom The Dark Ages _(Vulkan)_|Steam|Proton (CachyOS)|Works|
+Phasmophobia _(D3D11, D3D12)_|Steam|Steam Proton|Yes|
+Lethal Company _(Unknown)_|Steam|Steam Proton|Yes|
+Outlast Trials _(Unknown)_|Steam|Steam Proton|Yes|
+Insurgency: Sandstorm _(Unknown)_|Steam|Steam Proton|Yes|
+The Long Drive _(Unknown)_|Steam|Steam Proton|Yes|
+Content Warning _(Unknown)_|Steam|Steam Proton|Yes|
+Doom The Dark Ages _(Vulkan)_|Steam|Proton (CachyOS)|Yes|
 
 ### Intel iGPU primary
 Video Game|Launcher|Proton version|Compatible|Note
@@ -92,6 +92,6 @@ Video Game|Launcher|Proton version|Compatible|Note
 Quake Remastered _(Vulkan)_|Steam|Steam Proton|Yes|Desktop mode
 Resident Evil 2 Remake _(D3D12)_|Steam|Steam Proton|Yes|Desktop mode
 A Hat In Time _(Unknown)_|Steam|Proton-GE|Yes|Desktop Mode
-Dark Souls III _(D3D11)_|Steam|Steam Proton|Desktop Mode
-Death Stranding: Directors Cut _(D3D12)_|Steam|Steam Proton|Desktop Mode
+Dark Souls III _(D3D11)_|Steam|Steam Proton|Yes|Desktop Mode
+Death Stranding: Directors Cut _(D3D12)_|Steam|Steam Proton|Yes|Desktop Mode
 
