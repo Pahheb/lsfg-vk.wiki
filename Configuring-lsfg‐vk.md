@@ -20,7 +20,7 @@ Variable|Recommended Value|Description|Notes
 `LSFG_LOG_FILE`||Write all messages to a file in addition to the console|
 `LSFG_HDR`|1 when using HDR|Switches the shaders to HDR mode (scRGB not supported)|Do not set this flag if you're not using HDR
 `LSFG_FLOW_SCALE`|1.0|Lowers the flow scale, where 1.0 equals 100% and 0.25 equals 25%. This can improve performance|Use the benchmark to figure out what your system can handle.
-`LSFG_PERF_MODE`||Enable performance mode, which can as much as double the performance.|
+`LSFG_PERF_MODE`||Enable performance mode, which can as much as quintuple the performance.|
 
 Usually, specifying `ENABLE_LSFG=1` and `LSFG_MULTIPLIER` is enough:
 ```
