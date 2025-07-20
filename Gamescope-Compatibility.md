@@ -1,7 +1,7 @@
 Gamescope is the compositor used on the Steam Deck. Many Linux users use Gamescope outside of Steam as well, as it provides a nice canvas for a game to run in that doesn't need to fight with the compositor to work properly. It also has some neat upscaling features.
 
-For these exact reasons is Gamescope support one of the most anticipated things of this project.
-I do unfortunately have to announce, that after some research, Gamescope support will be impossible.
+Users are asking for an integration into Gamescope, so that if injecting into a game itself is not possible, Gamescope can do it instead.
+I do unfortunately have to announce, that after some research, Gamescope support will be impossible to do for me.
 
 Please do read the rest of this document so you actually understand what this means, because the impact will be much less than you think.
 
@@ -17,9 +17,9 @@ Let's understand what this means:
 2. The Wayland backend as the name suggests talks to Wayland directly. The downsides are obvious, this will not run on Windows and it will not run on X11. The upsides are amazing however: Images are fed directly to the Wayland compositor and synchronization does not rely on a queue anymore, meaning latency is significantly lower (on most compositors it's identical to SDL though). Also, while it sounds like a "Wayland" backend would work on all Wayland compositors, the compositor needs to implement something extremely specific. Due to this, the Wayland backend doesn't even work on Hyprland or GNOME.
 3. DRM is the interface provided by Linux itself. You talk directly to the monitors and directly to the GPU. Naturally this only works if you do not have Wayland or X11 running (e.g. you're on a white terminal or just have a blackscreen). Synchronization is implemented with a direct shot to the monitor, so V-Sync actually means V-Sync for once.
 
-As you may have already guessed by now, the Steam Deck itself runs in DRM mode Gamescope (at least as far as I know, I don't have any sources or did any testing myself). When you are in docked mode, the entire Steam UI and every game you play runs on this one instance of Gamescope.
+As you may have already guessed by now, the Steam Deck itself runs in DRM mode Gamescope (at least as far as I know, I don't have any sources or did any testing myself). When you are in game mode, the entire Steam UI and every game you play runs on this one instance of Gamescope.
 
-Once you switch into Desktop mode, Gamescope is stopped and a Wayland compositor (KDE) starts up.
+Once you switch into desktop mode, Gamescope is stopped and a Wayland (or X11) compositor (KDE) starts up.
 
 ### Understanding how lsfg-vk does frame pacing
 
@@ -49,11 +49,13 @@ lsfg-vk(layer): Failed to get device function pointer for vkAcquireNextImageKHR
 
 This is lsfg-vk screaming about not finding the methods responsible for swapchains, simply because they do not exist.
 
+And if you're asking, no, I will not implement lsfg-vk from scratch inside of Gamescope directly.
+
 ### What does this mean for me? Can I still use Gamescope?
 
 **Yes, you can absolutely still use Gamescope**, but it requires extra caution. Let me explain.
 
-lsfg-vk can be enabled in two places when using Gamescope:
+When enabling Gamescope, you can decide where to enable it:
 ```bash
 # enable lsfg-vk on gamescope
 $ ENABLE_LSFG=1 LSFG_MULTIPLIER=2 gamescope -- env DISABLE_LSFG=1 (...)
@@ -63,10 +65,12 @@ $ gamescope -- env ENABLE_LSFG=1 LSFG_MULTIPLIER=2 (...)
 $ ENABLE_LSFG=1 LSFG_MULTIPLIER=2 gamescope -- (...) # bad!
 ```
 
-As you've just learned, the first option here **will not work for non-SDL backends**.
+But as you've just learned, the first option here **does not work for non-SDL backends**.\
+That means, you have to enable it on the game itself and not gamescope.
 
-### Can I use the SDL backend?
+### What about the SDL backend?
 
+Like I said, enabling lsfg-vk on Gamescope does not work for non-SDL backends, but what about the SDL backend?\
 Unfortunately **you cannot use the SDL backend either** in most cases.
 
 Gamescope updates at a fixed refresh rate. It's the value you specify with `-r` or is inherited from your monitor. Gamescope does not care about when it receives a new frame from the game, it simply refreshes at a fixed rate. If your game has microstutters, or renders at a framerate that doesn't quite match up with Gamescope (fluctuating between 60 and 70 for example), you will get a very rough experience and extremely weird frame pacing. The only usecase for lsfg-vk on Gamescope itself would be if you're on some old, potentially 32-bit game that gets a dead-stable 30 fps and you wish to up that framerate. Other than that, do not use it.
@@ -74,8 +78,8 @@ Gamescope updates at a fixed refresh rate. It's the value you specify with `-r` 
 ## Summary
 
 I want to make this abundantly clear:
-- **You can keep using Gamescope with your games**
-- **You CANNOT add lsfg-vk to Gamescope, but you CAN add lsfg-vk to the game inside of Gamescope**
+- You can keep using Gamescope with your games, **as long as lsfg-vk is enabled on the game inside Gamescope**
+- **You CANNOT add lsfg-vk to Gamescope itself, UNLESS it's some old 32-bit game that's extremely stable and you use the SDL backend**
 
 Here's how you properly enable lsfg-vk on the game inside of Gamescope:
 ```bash
