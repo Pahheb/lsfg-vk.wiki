@@ -13,18 +13,20 @@ Configuring lsfg-vk is done by environment variables. Let's quickly go through s
 The following is a table of supported environment variables, their usage and recommended values, as well as some notes.
 Variable|Recommended Value|Description|Notes
 -|-|-|-
-`ENABLE_LSFG`|1|Enables the frame generation layer.|
+`LSFG_LEGACY`|1|Enables the frame generation layer.|
 `LSFG_MULTIPLIER`|2-4|Traditional FPS multiplier value.|If you set this value higher than your hardware supports, your game will crash. Try lowering this if you encounter any issues.
 `LSFG_DLL_PATH`||Override where lsfg-vk looks for Lossless Scaling. Specify the Lossless.dll file here, if you installed LS in a different location.
 `LSFG_LOG_DEBUG`||List of modules to enable debugging for.|This only works on Debug builds.
 `LSFG_LOG_FILE`||Write all messages to a file in addition to the console|
-`LSFG_HDR`|1 when using HDR|Switches the shaders to HDR mode (scRGB not supported)|Do not set this flag if you're not using HDR
+`LSFG_HDR_MODE`|1 when using HDR|Switches the shaders to HDR mode (scRGB not supported)|Do not set this flag if you're not using HDR
 `LSFG_FLOW_SCALE`|1.0|Lowers the flow scale, where 1.0 equals 100% and 0.25 equals 25%. This can improve performance|Use the benchmark to figure out what your system can handle.
-`LSFG_PERF_MODE`||Enable performance mode, which can as much as quintuple the performance.|
+`LSFG_PERFORMANCE_MODE`||Enable performance mode, which can as much as quintuple the performance.|
+`LSFG_EXPERIMENTAL_PRESENT_MODE`|fifo/vsync/immediate/mailbox|Overrides the present mode without altering synchronization logic. Very experimental.|
+`LSFG_EXPERIMENTAL_FPS_LIMIT`||Try to override the FPS limit on DXVK and VKD3D games BEFORE applying lsfg-vk|
 
-Usually, specifying `ENABLE_LSFG=1` and `LSFG_MULTIPLIER` is enough:
+Usually, specifying `LSFG_LEGACY=1` and `LSFG_MULTIPLIER` is enough:
 ```
-$ ENABLE_LSFG=1 LSFG_MULTIPLIER=4 vkcube
+$ LSFG_LEGACY=1 LSFG_MULTIPLIER=4 vkcube
 ```
 
 ### Benchmark
